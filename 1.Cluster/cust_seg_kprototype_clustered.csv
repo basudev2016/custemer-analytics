@@ -1,0 +1,176 @@
+CustomerID,Age,MonthlyIncome,MonthlyExpenditure,PurchaseFrequency,OnlinePurchasePercentage,MaritalStatus,PreferredProductCategory,EducationLevel,PriceSensitivity,Cluster
+1,26.6,51135,31610,12.1,87.4,Single,Electronics,School,Low,1
+2,22.5,55026,33414,9.5,84.2,Married,Fashion,Graduate,Medium,1
+3,27.1,51468,33861,8.8,86.4,Married,Fashion,School,Medium,1
+4,28.5,59960,35875,8.8,82.5,Married,Fashion,Graduate,Low,1
+5,25.2,44686,27281,8.9,84.4,Single,Fashion,Graduate,Low,1
+6,30.7,44084,29193,12.1,89.5,Married,Fashion,Graduate,Low,1
+7,25.5,49628,30642,10.9,85.0,Married,Electronics,School,Medium,1
+8,29.9,44781,32117,11.4,86.4,Single,Electronics,School,Medium,1
+9,29.2,43210,36733,9.9,89.0,Single,Electronics,Graduate,Medium,1
+10,29.3,56454,32252,8.0,89.7,Married,Fashion,Graduate,Medium,1
+11,28.5,47371,29771,11.0,94.3,Single,Fashion,Graduate,Medium,1
+12,29.4,55444,34488,11.8,85.3,Single,Fashion,Graduate,Low,1
+13,29.9,58946,26107,10.4,87.8,Married,Electronics,School,Low,1
+14,27.0,61268,28902,11.6,84.3,Single,Fashion,School,Low,1
+15,26.4,42859,36276,10.7,93.2,Single,Electronics,Graduate,Low,1
+16,30.1,59566,29463,10.1,80.7,Married,Electronics,Graduate,Medium,1
+17,28.6,54458,29549,12.7,88.4,Single,Fashion,School,Low,1
+18,29.1,60209,28116,12.0,89.6,Married,Fashion,School,Medium,1
+19,27.1,57653,30700,11.4,85.5,Married,Electronics,School,Low,1
+20,24.6,59492,34099,11.2,85.7,Single,Fashion,Graduate,Low,1
+21,24.9,53904,32009,8.2,91.5,Single,Fashion,School,Low,1
+22,32.2,47663,34025,12.5,89.1,Single,Fashion,Graduate,Low,1
+23,30.0,55908,31746,11.4,82.6,Married,Electronics,School,Low,1
+24,24.7,64598,28155,10.1,88.0,Married,Fashion,School,Low,1
+25,26.0,53120,30939,13.7,92.1,Married,Fashion,School,Low,1
+26,24.7,48446,28317,10.1,91.1,Married,Fashion,Graduate,Medium,1
+27,26.2,56900,35693,11.9,88.6,Single,Fashion,School,Medium,1
+28,26.8,55118,34398,12.0,89.6,Married,Fashion,Graduate,Medium,1
+29,26.8,51484,33208,9.8,81.9,Single,Electronics,School,Low,1
+30,26.9,49096,31522,12.0,83.8,Married,Electronics,Graduate,Low,1
+31,30.8,56390,34013,11.0,88.4,Single,Electronics,School,Medium,1
+32,24.0,50314,33381,11.0,96.0,Single,Electronics,School,Medium,1
+33,22.6,54988,34157,13.2,82.7,Single,Electronics,School,Low,1
+34,25.6,47950,25365,9.9,96.2,Single,Fashion,School,Medium,1
+35,26.2,60068,32886,9.3,91.2,Single,Electronics,School,Low,1
+36,26.4,52945,29704,11.2,92.0,Single,Fashion,School,Low,1
+37,25.6,48753,33684,13.3,91.6,Married,Electronics,Graduate,Low,1
+38,33.0,60794,35892,10.9,90.4,Married,Electronics,Graduate,Medium,1
+39,24.2,48296,28554,12.3,87.8,Single,Fashion,Graduate,Medium,1
+40,31.7,58684,34200,10.4,91.8,Single,Electronics,Graduate,Medium,1
+41,24.9,58860,29847,10.7,85.5,Single,Electronics,Graduate,Low,1
+42,24.5,50859,34267,11.5,81.3,Married,Electronics,Graduate,Medium,1
+43,25.4,46659,34408,10.8,80.7,Married,Electronics,School,Low,1
+44,26.0,48844,32244,11.3,88.2,Single,Electronics,Graduate,Low,1
+45,30.4,51027,28622,10.3,89.7,Single,Fashion,Graduate,Low,1
+46,46.5,112129,52819,6.0,41.2,Single,Electronics,Postgraduate,Medium,2
+47,43.9,120498,47490,7.6,47.1,Married,Electronics,Postgraduate,Low,2
+48,43.7,108872,53996,4.6,55.6,Single,Electronics,Graduate,Medium,2
+49,46.3,105226,62070,6.6,57.2,Married,Luxury,Graduate,Low,2
+50,38.9,119112,51248,6.1,59.0,Single,Luxury,Postgraduate,Medium,2
+51,38.6,123374,53172,6.1,63.0,Single,Luxury,Postgraduate,Low,2
+52,40.8,113509,58705,4.6,62.6,Married,Luxury,Postgraduate,Low,2
+53,46.9,113655,58581,5.1,53.3,Married,Luxury,Postgraduate,Low,2
+54,40.6,123351,54516,6.3,61.9,Married,Electronics,Postgraduate,Medium,2
+55,44.3,106263,52990,5.6,60.4,Married,Luxury,Graduate,Low,2
+56,41.2,115571,53963,6.4,58.4,Single,Luxury,Graduate,Medium,2
+57,39.9,100408,56376,7.4,54.9,Married,Electronics,Graduate,Low,2
+58,40.0,125629,50170,7.0,50.8,Single,Luxury,Graduate,Low,2
+59,47.5,124252,56990,4.7,56.5,Married,Electronics,Graduate,Medium,2
+60,38.4,124365,53414,4.7,55.5,Married,Electronics,Graduate,Medium,2
+61,44.2,124775,48950,4.7,67.1,Married,Electronics,Postgraduate,Medium,2
+62,38.7,125117,45435,7.3,55.3,Single,Electronics,Postgraduate,Low,2
+63,46.5,107025,53158,4.9,55.6,Married,Electronics,Postgraduate,Medium,2
+64,37.5,111273,54345,6.8,46.5,Married,Electronics,Postgraduate,Medium,2
+65,44.8,116060,50870,6.3,67.1,Married,Electronics,Postgraduate,Medium,2
+66,36.1,121721,49213,7.6,54.2,Married,Luxury,Postgraduate,Low,2
+67,45.0,114012,51802,5.3,54.5,Single,Electronics,Graduate,Low,2
+68,38.8,112560,57532,5.4,66.9,Married,Electronics,Graduate,Low,2
+69,36.2,110421,60063,7.7,55.9,Single,Electronics,Postgraduate,Medium,2
+70,39.6,117099,64283,6.9,40.3,Married,Electronics,Graduate,Low,2
+71,43.0,124513,60443,6.5,53.9,Married,Luxury,Postgraduate,Low,2
+72,42.6,106308,56525,5.5,47.8,Single,Luxury,Graduate,Low,2
+73,39.8,110026,50218,6.8,57.9,Single,Luxury,Graduate,Low,2
+74,36.9,122482,51734,6.1,53.5,Married,Luxury,Graduate,Medium,2
+75,45.2,117968,46193,4.5,46.1,Single,Luxury,Postgraduate,Low,2
+76,44.3,119884,54306,5.3,67.4,Single,Electronics,Postgraduate,Low,2
+77,38.7,116497,49738,6.6,46.7,Single,Luxury,Postgraduate,Medium,2
+78,40.9,113361,52305,6.2,66.9,Single,Luxury,Postgraduate,Low,2
+79,42.2,109433,47635,5.8,50.2,Married,Electronics,Graduate,Medium,2
+80,39.9,121617,48250,5.1,65.8,Married,Electronics,Graduate,Medium,2
+81,44.6,118607,59421,7.4,64.9,Married,Electronics,Postgraduate,Low,2
+82,36.4,118259,57378,6.1,43.8,Married,Luxury,Postgraduate,Low,2
+83,45.9,110758,52187,5.4,65.8,Married,Luxury,Postgraduate,Low,2
+84,41.1,111231,52286,5.9,51.1,Married,Electronics,Postgraduate,Medium,2
+85,42.5,106092,55906,4.7,56.5,Married,Electronics,Graduate,Low,2
+86,44.1,109542,54287,4.8,63.7,Married,Electronics,Postgraduate,Medium,2
+87,40.1,121486,48926,4.9,55.7,Single,Electronics,Postgraduate,Medium,2
+88,49.7,96513,53345,7.2,60.1,Married,Electronics,Postgraduate,Medium,2
+89,38.8,130916,52355,5.6,51.2,Married,Luxury,Postgraduate,Low,2
+90,45.0,108108,47548,5.8,53.6,Single,Luxury,Graduate,Medium,2
+91,49.0,68926,21691,2.4,17.8,Married,Home Essentials,Graduate,High,0
+92,47.2,59032,20266,3.1,18.8,Single,Groceries,School,High,0
+93,51.0,78048,23311,2.9,19.4,Married,Home Essentials,School,Medium,0
+94,52.4,69820,21994,3.7,22.2,Married,Groceries,School,Medium,0
+95,57.1,63448,22129,2.6,15.6,Married,Groceries,Graduate,High,0
+96,47.3,70235,26702,2.5,20.2,Married,Home Essentials,Graduate,High,0
+97,57.9,63948,21584,3.0,33.6,Married,Home Essentials,Graduate,Medium,0
+98,53.4,75790,19738,2.4,19.4,Married,Home Essentials,Graduate,Medium,0
+99,50.3,63626,22257,2.3,15.7,Married,Groceries,School,High,0
+100,53.3,66482,22947,3.3,26.5,Single,Groceries,School,Medium,0
+101,51.1,70790,18025,2.4,27.3,Single,Groceries,Graduate,High,0
+102,56.3,66978,27718,1.9,19.7,Married,Home Essentials,Graduate,Medium,0
+103,53.3,68254,23514,2.1,20.5,Single,Home Essentials,Graduate,Medium,0
+104,50.9,61965,18748,1.7,18.1,Married,Home Essentials,Graduate,High,0
+105,57.8,69358,24611,3.6,25.3,Married,Home Essentials,Graduate,High,0
+106,55.0,63260,19658,3.8,19.9,Married,Home Essentials,School,High,0
+107,45.9,58570,23146,4.2,23.3,Married,Home Essentials,School,High,0
+108,57.2,63432,22092,3.6,23.1,Single,Groceries,School,Medium,0
+109,54.9,73134,24844,4.4,21.3,Married,Groceries,School,Medium,0
+110,54.1,63968,24806,1.6,18.0,Married,Groceries,Graduate,Medium,0
+111,51.2,77280,27835,3.5,26.2,Married,Home Essentials,School,Medium,0
+112,52.8,71109,22704,3.2,28.0,Single,Groceries,Graduate,Medium,0
+113,54.7,69682,23699,3.3,10.2,Single,Home Essentials,School,Medium,0
+114,52.9,65434,24640,2.8,15.7,Married,Home Essentials,School,Medium,0
+115,56.9,73981,19930,2.4,16.1,Single,Home Essentials,Graduate,Medium,0
+116,56.7,68791,22575,2.1,11.8,Married,Home Essentials,Graduate,Medium,0
+117,46.6,73797,20097,3.8,20.0,Single,Home Essentials,School,High,0
+118,56.2,78335,26319,3.3,23.5,Single,Groceries,School,High,0
+119,51.0,62591,29004,1.6,10.2,Married,Home Essentials,Graduate,High,0
+120,57.1,73680,26163,3.5,27.7,Married,Home Essentials,Graduate,Medium,0
+121,53.4,60185,26038,1.6,32.9,Married,Home Essentials,School,Medium,0
+122,51.8,66518,29032,3.7,19.4,Married,Groceries,Graduate,Medium,0
+123,56.6,74610,28875,3.3,23.4,Single,Groceries,Graduate,High,0
+124,57.1,66155,18886,2.7,21.0,Married,Groceries,School,Medium,0
+125,51.5,63753,22182,2.2,17.5,Married,Home Essentials,Graduate,Medium,0
+126,54.1,66125,28421,1.8,22.7,Married,Groceries,Graduate,Medium,0
+127,56.4,68245,24393,3.4,21.8,Married,Home Essentials,Graduate,Medium,0
+128,56.6,73093,26684,3.1,29.6,Single,Groceries,Graduate,Medium,0
+129,48.9,70597,26294,3.3,16.5,Single,Home Essentials,School,High,0
+130,54.8,73271,24347,3.4,14.1,Single,Groceries,Graduate,Medium,0
+131,53.2,75992,21022,2.9,20.0,Single,Groceries,School,Medium,0
+132,56.4,64133,23623,3.1,16.5,Married,Groceries,School,Medium,0
+133,52.9,71701,26901,4.1,28.7,Single,Home Essentials,Graduate,High,0
+134,56.7,61651,24657,3.2,17.2,Single,Groceries,Graduate,Medium,0
+135,54.2,65562,27055,4.4,26.0,Married,Groceries,Graduate,High,0
+136,40.4,85946,40106,8.6,53.0,Single,Groceries,Postgraduate,Medium,2
+137,39.0,62027,35381,5.4,71.0,Married,Fashion,Postgraduate,High,2
+138,33.1,68118,39593,6.8,52.6,Single,Groceries,Graduate,Medium,2
+139,37.0,85377,33543,7.7,37.1,Married,Fashion,Graduate,Low,2
+140,40.0,72666,32655,6.0,69.1,Single,Groceries,School,High,0
+141,41.9,71462,33082,8.9,62.9,Married,Electronics,Postgraduate,High,2
+142,46.9,70144,37157,6.5,66.7,Single,Luxury,School,High,0
+143,42.1,76662,33928,5.1,47.4,Single,Groceries,Graduate,Low,2
+144,34.1,64507,30538,5.3,68.8,Single,Luxury,Postgraduate,High,2
+145,45.9,61236,38845,6.3,65.7,Single,Luxury,Graduate,Low,2
+146,32.9,87241,39351,8.1,67.4,Single,Home Essentials,School,Medium,1
+147,36.6,83579,31891,8.9,59.4,Married,Electronics,Postgraduate,Low,2
+148,35.6,86496,40851,6.9,68.4,Married,Luxury,Graduate,Medium,2
+149,43.8,85497,34256,7.0,51.7,Single,Electronics,Postgraduate,Low,2
+150,45.7,61709,38505,6.9,49.8,Single,Luxury,School,Medium,0
+151,31.5,65253,32469,6.8,55.5,Married,Fashion,School,Medium,1
+152,45.9,60873,34797,5.2,55.1,Single,Home Essentials,School,Medium,0
+153,34.0,70442,29623,8.4,61.0,Single,Electronics,School,Medium,1
+154,46.5,75481,39404,8.3,65.4,Married,Home Essentials,Postgraduate,Low,2
+155,46.3,60622,32193,5.9,41.0,Married,Fashion,Graduate,Low,0
+156,35.4,61564,31906,6.7,66.8,Married,Fashion,School,Medium,1
+157,40.7,60538,38353,7.1,44.7,Single,Groceries,Graduate,Low,2
+158,41.1,67882,37349,6.7,61.6,Single,Luxury,Graduate,Low,2
+159,47.2,77828,36312,8.1,55.3,Single,Home Essentials,Graduate,Low,2
+160,41.4,72232,32155,8.0,49.3,Single,Groceries,School,High,0
+161,41.8,63396,40640,7.3,65.3,Single,Fashion,Graduate,High,2
+162,36.1,81063,30868,8.3,62.4,Married,Electronics,School,Low,1
+163,42.9,74997,28605,6.2,36.8,Single,Fashion,Graduate,Medium,0
+164,39.3,86719,36897,6.9,36.5,Single,Groceries,Graduate,Low,2
+165,45.6,70876,32476,5.5,49.7,Married,Home Essentials,Graduate,Medium,0
+166,47.5,76259,39338,7.0,72.0,Married,Fashion,Postgraduate,Medium,2
+167,31.4,79741,41473,5.7,46.8,Single,Fashion,Graduate,High,2
+168,35.3,74611,37873,7.9,41.7,Married,Groceries,Graduate,Low,2
+169,43.1,89871,33776,7.5,52.4,Single,Fashion,Postgraduate,High,2
+170,37.3,76812,41125,8.0,41.4,Single,Electronics,Postgraduate,High,2
+171,44.1,61140,30068,5.3,66.1,Married,Groceries,Graduate,High,0
+172,30.6,65027,39125,6.8,49.8,Married,Fashion,Postgraduate,Low,2
+173,39.5,73042,33150,7.6,45.0,Single,Fashion,Postgraduate,Low,2
+174,39.0,72680,37202,5.5,66.0,Married,Electronics,Postgraduate,Medium,2
+175,42.5,76095,31279,5.5,69.1,Married,Electronics,Postgraduate,Medium,2
